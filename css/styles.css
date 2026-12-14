@@ -245,6 +245,20 @@ textarea {
   cursor: not-allowed;
 }
 
+/* ========== Botão Smartlink (Adsterra) ========== */
+.smartlink-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 12px auto;
+}
+
+.smartlink-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
 /* ========== Banner Carousel ========== */
 .banner-section {
   margin-bottom: 20px;
