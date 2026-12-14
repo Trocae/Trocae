@@ -8,6 +8,20 @@
   <title>Trocaê – Escambo Local</title>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔄</text></svg>">
+  <style>
+    /* Espaços de publicidade: só aparecem depois que o código do anúncio for colado */
+    .ad-slot { display: none; }
+    .ad-slot:has(script) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin: 16px auto;
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .ad-label { font-size: 11px; opacity: .6; }
+  </style>
 </head>
 <body>
   <!-- Header -->
@@ -51,6 +65,12 @@
       </div>
     </section>
 
+    <!-- Anúncio 1: abaixo do carrossel -->
+    <aside class="ad-slot container" aria-label="Publicidade">
+      <span class="ad-label">Publicidade</span>
+      <!-- COLE AQUI O CÓDIGO DO BANNER 320x50 DO ADSTERRA -->
+    </aside>
+
     <!-- Search -->
     <section class="search-section container">
       <div class="search-bar">
@@ -82,6 +102,12 @@
         <p>Carregando ofertas...</p>
       </div>
     </section>
+
+    <!-- Anúncio 2: depois das ofertas -->
+    <aside class="ad-slot container" aria-label="Publicidade">
+      <span class="ad-label">Publicidade</span>
+      <!-- COLE AQUI O CÓDIGO DO BANNER 300x250 DO ADSTERRA -->
+    </aside>
   </main>
 
   <!-- Footer -->
